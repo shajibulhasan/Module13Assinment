@@ -378,7 +378,7 @@ class _BMIScreenState extends State<BMIScreen> {
               ),
             ),
             const SizedBox(height: 16),
-            _buildResultCard(),12
+            _buildResultCard(),
           ],
         ),
       ),
