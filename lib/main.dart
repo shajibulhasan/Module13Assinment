@@ -343,7 +343,6 @@ class _BMIScreenState extends State<BMIScreen> {
             ),
             IconButton(
               onPressed: () {
-                // copy to clipboard or show details
                 final text = 'BMI: $bmiText, Category: $_category';
                 Clipboard.setData(ClipboardData(text: text));
                 ScaffoldMessenger.of(context).showSnackBar(const SnackBar(content: Text('Copied result to clipboard')));
@@ -379,13 +378,7 @@ class _BMIScreenState extends State<BMIScreen> {
               ),
             ),
             const SizedBox(height: 16),
-            _buildResultCard(),
-            const SizedBox(height: 24),
-            const Text('Notes:', style: TextStyle(fontWeight: FontWeight.bold)),
-            const SizedBox(height: 8),
-            const Text('- Accepts decimal inputs (e.g., 70.5 kg, 1.72 m, 5 ft 7.5 in).'),
-            const Text('- Inches >= 12 automatically carry to feet.'),
-            const Text('- No crashes on empty/invalid input; shows friendly error messages.'),
+            _buildResultCard(),12
           ],
         ),
       ),
